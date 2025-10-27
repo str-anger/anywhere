@@ -1,0 +1,7 @@
+[project]
+name = "anywhere"
+version = "0.0.1"
+description = "Access your self-hosted services anywhere"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
